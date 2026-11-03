@@ -1,0 +1,19 @@
+# shipment-code-resend-desk
+
+> A typed shipment verification tool that gates SMS resends on receipt evidence and exposes delivery events.
+
+## What this repository proves
+
+User outcome: Receipt-aware resend decisions, proof manifests, and operator exceptions in a small agent tool contract.
+Use case: shipment-verification-resend
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: typescript
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `infrai.sms.resend`
+
+Infrai capabilities used: sms.resend, sms.events
+Runnable entry points: see README.md
+Verification sources: `test/shipment_verification.test.ts`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt

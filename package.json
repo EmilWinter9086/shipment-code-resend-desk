@@ -1,0 +1,14 @@
+{
+  "name": "shipment-code-resend-desk",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node src/verification_service.ts",
+    "test": "node --test test/shipment_verification.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": { "zod": "^3.24.2" },
+  "devDependencies": { "@types/node": "^22.10.0", "typescript": "^5.8.3" },
+  "engines": { "node": ">=22.18.0" }
+}
